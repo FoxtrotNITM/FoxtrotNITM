@@ -1,7 +1,8 @@
 Hello everybody my name is FoxtrotNITM and welcome to my Github page.
 
 What i'm currently working on:
-- Heavens Fall -
+
+\- Heavens Fall -
 
 **Heavens Fall** is a Doom-inspired OPPOSITE game, which takes place in Heaven, the story? I've still got no idea, working on the mechanics until something pops!
 
