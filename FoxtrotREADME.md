@@ -12,7 +12,9 @@ Am i good at **Modeling**? Not the best. **Texturing**? also no.
 
 Do i have the budget to hire anyone? Also no. Will any game look like it *had* budget? No.
 .... 
+
 \-----------
+
 hey yeah no fuck that above. that was well over a year ago back in 2024.
 
 Currently, I'm working on **MalOS**. A game where a war machine fights to reclaim the emperor of the kingdom, free them from captivity of the colonizer, and not die along the way. 
