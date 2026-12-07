@@ -12,8 +12,11 @@ Am i good at **Modeling**? Not the best. **Texturing**? also no.
 
 Do i have the budget to hire anyone? Also no. Will any game look like it *had* budget? No.
 .... 
-hey yeah no fuck that above. that was a year ago. 
+-----------
+hey yeah no fuck that above. that was well over a year ago back in 2024.
 
 Currently, I'm working on **MalOS**. A game where a war machine fights to reclaim the emperor of the kingdom, free them from captivity of the colonizer, and not die along the way. 
 
 The game will feature melee combat as well as an expanse choice of abilities that should please every play style. - Passive? go for it. Aggressive? love that. Punisher?... sure...
+
+The game will also feature a 3rd person customizable camera and *many* accessibility features. Even your grandma will be able to finish the game. 
